@@ -1,0 +1,5 @@
+{
+  "name": "AI Film Producer with Veo 3.1",
+  "description": "An AI-powered application to plan, script, and generate a 10-minute film using Gemini and the Veo 3.1 video generation model. Features detailed script planning, scene-by-scene video generation, and project management tools.",
+  "requestFramePermissions": []
+}
